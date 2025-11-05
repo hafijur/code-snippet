@@ -158,3 +158,15 @@ SELECT user, host, plugin FROM mysql.user
 ```
 ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'your_password';
 ```
+
+# If you want to see them first before deleting:
+
+```
+find /path/to/your/directory -type f -daystart -mtime 0
+```
+
+# Once verified, delete them:
+
+```
+find /path/to/your/directory -type f -daystart -mtime 0 -delete
+```
