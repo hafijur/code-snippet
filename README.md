@@ -123,7 +123,10 @@ sudo git clone https://github.com/nvm-sh/nvm.git /usr/local/nvm \
         </IfModule>
     </VirtualHost>
 ```
-
+# Git http config save command
+    ```
+    git config credential.helper store
+    ```
 
 # For laravel permission change and git untrack file issue do those steps
 
